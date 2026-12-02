@@ -17,10 +17,10 @@
 Summary:	A GNOME application for taking pictures and videos from a webcam
 Name:		cheese
 Version:	44.1
-Release:	9
+Release:	10
 License:	GPLv2+
 Group:		Video
-Url:		https://www.gnome.org/projects/cheese/
+Url:		https://wiki.gnome.org/Apps/Cheese
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/cheese/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	gnome-common
